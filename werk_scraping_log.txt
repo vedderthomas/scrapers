@@ -1,0 +1,308 @@
+2025-08-04 15:21:13,028 - INFO - 🚀 Starting MAXIMUM content extraction from https://www.werk.nl/
+2025-08-04 15:21:13,028 - INFO - 🗺️ Extracting ALL URLs from https://www.werk.nl/
+2025-08-04 15:21:13,136 - INFO - ✓ Found sitemap: https://www.werk.nl/sitemapindex.xml
+2025-08-04 15:21:13,137 - INFO -   📄 Processing sub-sitemap: https://www.werk.nl/arbeidsmarktinformatie/sitemap.xml
+2025-08-04 15:21:13,302 - INFO - ✓ Found sitemap: https://www.werk.nl/arbeidsmarktinformatie/sitemap.xml
+2025-08-04 15:21:13,305 - INFO -   📄 Processing sub-sitemap: https://www.werk.nl/werkgevers/sitemap.xml
+2025-08-04 15:21:13,337 - INFO - ✓ Found sitemap: https://www.werk.nl/werkgevers/sitemap.xml
+2025-08-04 15:21:13,338 - INFO -   📄 Processing sub-sitemap: https://www.werk.nl/werkzoekenden/sitemap.xml
+2025-08-04 15:21:13,367 - INFO - ✓ Found sitemap: https://www.werk.nl/werkzoekenden/sitemap.xml
+2025-08-04 15:21:13,368 - INFO -   📄 Processing sub-sitemap: https://www.werk.nl/wsp/sitemap.xml
+2025-08-04 15:21:13,394 - INFO - ✓ Found sitemap: https://www.werk.nl/wsp/sitemap.xml
+2025-08-04 15:21:13,410 - INFO - ✓ Found sitemap: https://www.werk.nl/robots.txt
+2025-08-04 15:21:13,411 - INFO - 📊 Limited to 10000 pages
+2025-08-04 15:21:13,411 - INFO - 📊 Starting to scrape 1168 URLs
+2025-08-04 15:21:13,411 - INFO - 🔍 Testing if JavaScript is needed...
+2025-08-04 15:21:13,703 - INFO - 📄 Regular HTTP scraping will be used
+2025-08-04 15:21:13,703 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/specifieke-groepen/arbeidsbeperkten/uwv-monitor-arbeidsparticipatie-arbeidsbeperkten2020
+2025-08-04 15:21:14,110 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/webinar
+2025-08-04 15:21:14,472 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/service-contact/van-beroep-veranderen
+2025-08-04 15:21:14,603 - WARNING - discarding data: None
+2025-08-04 15:21:14,605 - INFO - 🔄 Fallback to JS for: https://www.werk.nl/arbeidsmarktinformatie/service-contact/van-beroep-veranderen
+2025-08-04 15:21:19,760 - INFO - 📄 Scraping: https://www.werk.nl/werkgevers/over/spelregels/netwerkmarketingvacatures/index.aspx
+2025-08-04 15:21:20,190 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/zo-blijft-u-zichtbaar-ook-na-uw-sollicitatie.aspx
+2025-08-04 15:21:20,597 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/midden-limburg/artikelen
+2025-08-04 15:21:21,118 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/kansen-arbeidsmarkt/kansrijke-beroepen
+2025-08-04 15:21:21,499 - INFO - 📄 Scraping: https://www.werk.nl/wsp/zuid-limburg/arbeidsmarkt/zakelijke-dienstverlening/index.aspx
+2025-08-04 15:21:27,884 - INFO - 📄 Scraping: https://www.werk.nl/werkgevers/over/index.aspx
+2025-08-04 15:21:28,281 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/midden-gelderland/regio-in-beeld-2024
+2025-08-04 15:21:28,734 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/solliciteren/tips/sollicitatiebrief/index.aspx
+2025-08-04 15:21:29,123 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/zuidoost-brabant/personeelstekort-blijft-probleem-voor-brabantse-industrie
+2025-08-04 15:21:29,564 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/specifieke-groepen/ww/ww-ontwikkelingen
+2025-08-04 15:21:30,014 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/prognose-trends/arbeidsmigratie-kan-krapte-verlichten-en-verergeren
+2025-08-04 15:21:30,506 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/solliciteren/baankansen/hoeveel-werk-is-er/index.aspx
+2025-08-04 15:21:30,914 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/prognose-trends/de-7-pieken-en-dalen-op-de-arbeidsmarkt-sinds-2008
+2025-08-04 15:21:31,381 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/persoonlijke-swot-analyse.aspx
+2025-08-04 15:21:31,794 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/stedendriehoek-noordwest-veluwe/werkgelegenheid-stedendriehoek-en-noordwest-veluwe-licht-geraakt-door-corona
+2025-08-04 15:21:32,296 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/zoeken/index.aspx
+2025-08-04 15:21:32,696 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/west-brabant/regio-in-beeld-2022
+2025-08-04 15:21:33,138 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/werkgeluk-bespreken-tijdens-een-sollicitatiegesprek-zo-doet-u-dat.aspx
+2025-08-04 15:21:33,553 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/drenthe/regio-in-beeld-2024
+2025-08-04 15:21:34,035 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/gemeenten
+2025-08-04 15:21:34,611 - INFO - 📄 Scraping: https://www.werk.nl/werkgevers/vacature_activeren/index.aspx
+2025-08-04 15:21:35,000 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/transport-logistiek/oplossingen-tekorten-chauffeurs-logistiek-medewerkers
+2025-08-04 15:21:35,441 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/kansen-arbeidsmarkt/kansrijke-beroepen-voor-hbo-en-wo
+2025-08-04 15:21:35,966 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/haaglanden/artikelen
+2025-08-04 15:21:36,482 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/holland-rijnland
+2025-08-04 15:21:37,011 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/flevoland/onbenut-talent-flevoland
+2025-08-04 15:21:37,502 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/zuid-holland-centraal/artikelen
+2025-08-04 15:21:38,047 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/veluwe-stedendriehoek
+2025-08-04 15:21:38,568 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/zuid-holland-centraal/onbenut-talent-zuid-holland-centraal
+2025-08-04 15:21:38,994 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/groningen/doorstroom-ww-naar-bijstand
+2025-08-04 15:21:39,441 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/overheid/steeds-meer-werk-bij-de-overheid
+2025-08-04 15:21:39,908 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/tips/boven-46-jaar/index.aspx
+2025-08-04 15:21:40,315 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/schoonmaak/bijna-11000-schoonmaakbanen-verdwenen-in-2020
+2025-08-04 15:21:40,859 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/midden-holland/regio-in-beeld-2023
+2025-08-04 15:21:41,290 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/rijk-van-nijmegen/regio-in-beeld-2021
+2025-08-04 15:21:41,714 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/rijnmond/werkgelegenheid-rijnmond-sterk-geraakt-door-corona
+2025-08-04 15:21:42,166 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/specifieke-groepen/jeugd/basiscijfers-jeugd
+2025-08-04 15:21:42,631 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/vrijwilligerswerk-helpt-bij-vinden-baan.aspx
+2025-08-04 15:21:43,050 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/cultuur-sport-recreatie/sterk-geraakt-door-coronacrisis
+2025-08-04 15:21:43,536 - INFO - 📄 Scraping: https://www.werk.nl/wsp/zuid-limburg/contact/terugbelformulier/index.aspx
+2025-08-04 15:21:43,934 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/holland-rijnland/structureel-personeelstekort-kinderopvang
+2025-08-04 15:21:44,384 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/solliciteren-onder-uw-niveau.aspx
+2025-08-04 15:21:44,805 - INFO - 📄 Scraping: https://www.werk.nl/werkgevers/fout/index.aspx
+2025-08-04 15:21:45,232 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/eigen-bedrijf-starten-volg-het-stappenplan.aspx
+2025-08-04 15:21:45,630 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/prognose-trends/duiding-arbeidsmarkt-eerste-helft-2021
+2025-08-04 15:21:46,073 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/prognose-trends/prognose-2021
+2025-08-04 15:21:46,530 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/prognose-trends/spanningsindicator-seizoen-zorgt-voor-meer-krapte
+2025-08-04 15:21:46,711 - INFO - 💾 Saved 50 pages to pure_content/complete_content_20250804_152146.json
+2025-08-04 15:21:46,711 - INFO - 📊 Progress: 50/1168 | Success: 50 | Failed: 0
+2025-08-04 15:21:47,016 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/midden-limburg/regio-in-beeld-2022
+2025-08-04 15:21:47,445 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/banenafspraak/toename-van-315-werkzame-personen-op-een-beschutte-werkplek
+2025-08-04 15:21:47,903 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/vacatures/print/index.aspx
+2025-08-04 15:21:47,939 - WARNING - discarding data: None
+2025-08-04 15:21:47,941 - INFO - 🔄 Fallback to JS for: https://www.werk.nl/werkzoekenden/vacatures/print/index.aspx
+2025-08-04 15:21:52,175 - WARNING - discarding data: None
+2025-08-04 15:21:52,484 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/klimaat
+2025-08-04 15:21:52,958 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/transport-logistiek/herstel-transport-en-logistiek-gaat-traag
+2025-08-04 15:21:53,415 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/noordoost-brabant
+2025-08-04 15:21:53,918 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/horeca/minder-werkbehoud-tijdens-corona-personeelstekort-dreigt
+2025-08-04 15:21:54,378 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/prognose-trends/vaardigheden-arbeidsmarkt
+2025-08-04 15:21:54,863 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/werving-behoud/24-oplossingen-om-personeelstekort-op-te-lossen
+2025-08-04 15:21:55,351 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/zuid-kennemerland-ijmond/werkgelegenheid-zuid-kennemerland-en-ijmond-sterk-geraakt-door-corona
+2025-08-04 15:21:55,821 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/banenafspraak/toename-van-320-werkzame-personen-op-beschutte-werkplek-Q2-2022
+2025-08-04 15:21:56,294 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/noord-limburg/regio-in-beeld-2021
+2025-08-04 15:21:56,769 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/van-administratief-medewerker-naar-ontbijtkok-ronny-pakte-zijn-kans.aspx
+2025-08-04 15:21:57,181 - INFO - 📄 Scraping: https://www.werk.nl/wsp/zoeken/index.aspx
+2025-08-04 15:21:57,286 - WARNING - Regular scraping failed for https://www.werk.nl/wsp/zoeken/index.aspx: 404 Client Error: Not Found for url: https://www.werk.nl/wsp/fout/404.aspx?aspxerrorpath=/wsp/zoeken/index.aspx
+2025-08-04 15:21:57,286 - INFO - 🔄 Fallback to JS for: https://www.werk.nl/wsp/zoeken/index.aspx
+2025-08-04 15:22:01,851 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/zuid-kennemerland-ijmond/regio-in-beeld-2022
+2025-08-04 15:22:02,337 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/zwolle
+2025-08-04 15:22:02,862 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/flevoland/regio-in-beeld-2022
+2025-08-04 15:22:03,345 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/eidas-melding/annuleren.aspx
+2025-08-04 15:22:03,746 - INFO - 📄 Scraping: https://www.werk.nl/werkgevers/contract-ontslag/contract-loon/einde-contract/index.aspx
+2025-08-04 15:22:04,145 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/kansen-arbeidsmarkt/ondanks-digitalisering-goede-baankansen-in-deze-3-beroepen
+2025-08-04 15:22:04,595 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/helmond-de-peel/onbenut-talent-helmond-de-peel-2023
+2025-08-04 15:22:05,036 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/service-contact/veelgestelde-vragen
+2025-08-04 15:22:05,504 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/kansen-arbeidsmarkt/welke-beroepen-meest-getroffen-door-coronacrisis
+2025-08-04 15:22:05,963 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/de-7-grootste-vooroordelen-over-zelfstandig-ondernemen-vanuit-de-ww.aspx
+2025-08-04 15:22:06,383 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/hier-hoeft-u-geen-antwoord-op-te-geven-tijdens-een-sollicitatiegesprek.aspx
+2025-08-04 15:22:06,807 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/artikelen
+2025-08-04 15:22:07,232 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/slim-vacatures-zoeken.aspx
+2025-08-04 15:22:07,663 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/cookies
+2025-08-04 15:22:08,121 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/kansen-arbeidsmarkt/artikelen
+2025-08-04 15:22:08,646 - INFO - 📄 Scraping: https://www.werk.nl/wsp/zuid-limburg/arbeidsmarkt/beveiliging/index.aspx
+2025-08-04 15:22:09,057 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/werving-behoud/invloed-technologische-ontwikkelingen
+2025-08-04 15:22:09,517 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/rouw-na-baanverlies.aspx
+2025-08-04 15:22:09,910 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/friesland/spanning-arbeidsmarkt-neemt-weer-toe
+2025-08-04 15:22:10,350 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/specifieke-groepen/jeugd/regionale-inzichten-over-jongeren-op-de-arbeidsmarkt-2024-2025
+2025-08-04 15:22:10,826 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/specifieke-groepen/ww/kleine-afname-ww-februari-2021
+2025-08-04 15:22:11,243 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/drenthe/regio-in-beeld-2022
+2025-08-04 15:22:11,679 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/werving-behoud/werkgevers-moeilijk-vervulbare-vacatures
+2025-08-04 15:22:12,149 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/haaglanden
+2025-08-04 15:22:12,688 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/gorinchem/regio-in-beeld-2024
+2025-08-04 15:22:13,132 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/begrippenlijst
+2025-08-04 15:22:13,584 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/banenafspraak/toename-van-261-werkzame-personen-op-een-beschutte-werkplek-Q4-2024
+2025-08-04 15:22:13,962 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/rijk-van-nijmegen/spanning-arbeidsmarkt-neemt-weer-toe
+2025-08-04 15:22:14,417 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/over-werk-nl/diensten-hulpmiddelen/index.aspx
+2025-08-04 15:22:14,808 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/sociaal-jeugd-kinderopvang/factsheet
+2025-08-04 15:22:15,285 - INFO - 📄 Scraping: https://www.werk.nl/wsp/zuid-limburg/diensten/informatie-advies/participatiewet/index.aspx
+2025-08-04 15:22:15,681 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/wat-werkt-voor-jou-adviseur-werk.aspx
+2025-08-04 15:22:16,092 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/solliciteren/baankansen/ontwikkel-uzelf/leren-werken/stages/index.aspx
+2025-08-04 15:22:16,583 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/over-werk-nl/dienstverlening/dreigende-werkloosheid/index.aspx
+2025-08-04 15:22:17,017 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/specifieke-groepen/ww/7-op-10-werkhervatters-blijven-na-ww-langer-dan-jaar-werken
+2025-08-04 15:22:17,468 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/achterhoek/regio-in-beeld-2021
+2025-08-04 15:22:17,638 - INFO - 💾 Saved 99 pages to pure_content/complete_content_20250804_152217.json
+2025-08-04 15:22:17,638 - INFO - 📊 Progress: 100/1168 | Success: 99 | Failed: 1
+2025-08-04 15:22:17,943 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/is-een-eigen-bedrijf-iets-voor-u.aspx
+2025-08-04 15:22:18,358 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/werving-behoud/werkgevers-zetten-open-hiring-nog-beperkt-in
+2025-08-04 15:22:18,739 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/solliciteren/werk-zoeken/social-media/twitter/index.aspx
+2025-08-04 15:22:19,155 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/rivierenland
+2025-08-04 15:22:19,690 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/midden-utrecht/regio-in-beeld-2024
+2025-08-04 15:22:20,177 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/zorg/snel-herstel-banengroei-zorg
+2025-08-04 15:22:20,656 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/specifieke-groepen/ww/minder-werkhervatting-vanuit-ww-via-uitzendcontract
+2025-08-04 15:22:21,089 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/baanaanbod-gekregen.aspx
+2025-08-04 15:22:21,492 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/prognose-trends/great-resignation-nederland
+2025-08-04 15:22:21,983 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/helmond-de-peel/regio-in-beeld-2021
+2025-08-04 15:22:22,458 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/groningen/regio-in-beeld-2024
+2025-08-04 15:22:22,952 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/friesland
+2025-08-04 15:22:23,457 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/overheid
+2025-08-04 15:22:23,887 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/ict/ongekende-krapte
+2025-08-04 15:22:24,315 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/banenafspraak/toename-350-werkzame-personen-op-beschutte-werkplek-vierde-kwartaal-2020
+2025-08-04 15:22:24,796 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/sleep-een-baan-uit-de-stage-bij-uw-opleiding-4-tips.aspx
+2025-08-04 15:22:25,224 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/noord-limburg/regio-in-beeld-2024
+2025-08-04 15:22:25,700 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/solliciteren/baankansen/index.aspx
+2025-08-04 15:22:26,105 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/west-brabant/artikelen
+2025-08-04 15:22:26,630 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/scherp-alert-en-klantgericht.aspx
+2025-08-04 15:22:27,048 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/specifieke-groepen/artikelen
+2025-08-04 15:22:27,701 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/solliciteren/index.aspx
+2025-08-04 15:22:28,103 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/tips/regelingen/index.aspx
+2025-08-04 15:22:28,548 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/twente/twentse-werkgelegenheid-licht-geraakt-door-corona
+2025-08-04 15:22:29,021 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/midden-brabant/regio-in-beeld-2023
+2025-08-04 15:22:29,483 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/midden-holland
+2025-08-04 15:22:30,035 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/algemene-voorwaarden-melding.aspx
+2025-08-04 15:22:30,466 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/blaas-werkgevers-omver-met-een-creatieve-sollicitatie.aspx
+2025-08-04 15:22:30,887 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/overheid/oplossingen-tekorten-overheidspersoneel
+2025-08-04 15:22:31,372 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/niet-geautoriseerd.aspx
+2025-08-04 15:22:31,771 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/groningen/artikelen
+2025-08-04 15:22:32,299 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/zuid-holland-centraal
+2025-08-04 15:22:32,860 - INFO - 📄 Scraping: https://www.werk.nl/wsp/zuid-limburg/arbeidsmarkt/zorg-en-welzijn/index.aspx
+2025-08-04 15:22:33,248 - INFO - 📄 Scraping: https://www.werk.nl/werkgevers/veelgestelde-vragen/index.aspx
+2025-08-04 15:22:33,641 - INFO - 📄 Scraping: https://www.werk.nl/werkgevers/wervingsadvies/personeel-zoeken-europa/index.aspx
+2025-08-04 15:22:34,065 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/solliciteren/werk-zoeken/vacatures/index.aspx
+2025-08-04 15:22:34,492 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/solliciteren/europa/index.aspx
+2025-08-04 15:22:34,913 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/beroep-in-de-spotlights--mechanisch-operator.aspx
+2025-08-04 15:22:35,363 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/midden-gelderland
+2025-08-04 15:22:35,861 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/noordoost-brabant/onbenut-talent-noordoost-brabant
+2025-08-04 15:22:36,331 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/kansen-arbeidsmarkt/kansrijke-beroepen-kies-techniek
+2025-08-04 15:22:36,825 - INFO - 📄 Scraping: https://www.werk.nl/wsp/zuid-limburg/arbeidsmarkt/ict/index.aspx
+2025-08-04 15:22:37,224 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/visie/kansen-voor-50-plussers
+2025-08-04 15:22:37,644 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/specifieke-groepen/ww/uitstroom-bijstand
+2025-08-04 15:22:38,017 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/visie/open-hiring-opent-deuren-voor-ongezien-talent
+2025-08-04 15:22:38,485 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/ontdek-waar-u-wilt-werken-doe-de-bedrijfskeuzetest.aspx
+2025-08-04 15:22:38,923 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/zuid-holland-centraal/personeelstekorten-kinderopvang
+2025-08-04 15:22:39,400 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/waarom-arbeidsmarktregios
+2025-08-04 15:22:39,871 - INFO - 📄 Scraping: https://www.werk.nl/werkgevers/toegang-eenmanszaak/aanvraag-gelukt/index.aspx
+2025-08-04 15:22:40,258 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/midden-utrecht/onbenut-talent-midden-utrecht-2023
+2025-08-04 15:22:40,458 - INFO - 💾 Saved 149 pages to pure_content/complete_content_20250804_152240.json
+2025-08-04 15:22:40,458 - INFO - 📊 Progress: 150/1168 | Success: 149 | Failed: 1
+2025-08-04 15:22:40,764 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/prognose-trends/duiding-arbeidsmarktontwikkelingen-april-2022
+2025-08-04 15:22:41,246 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/midden-brabant/spanning-arbeidsmarkt-neemt-weer-toe
+2025-08-04 15:22:41,724 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/tips/taal/index.aspx
+2025-08-04 15:22:42,145 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/veluwe-stedendriehoek/regio-in-beeld-2021
+2025-08-04 15:22:42,633 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/beveiliging
+2025-08-04 15:22:43,092 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/friesland/regio-in-beeld-2024
+2025-08-04 15:22:43,585 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/zo-vindt-u-een-baan-via-social-media.aspx
+2025-08-04 15:22:44,002 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/werken-voor-een-uitzendbureau-u-zoekt-zij-vinden.aspx
+2025-08-04 15:22:44,401 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/horeca/oplossingen-tekorten-horecaberoepen
+2025-08-04 15:22:44,843 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/kansen-arbeidsmarkt/minder-vraag-naar-administratief-personeel
+2025-08-04 15:22:45,327 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/banenafspraak/88988-extra-banen-gecreeerd-binnen-de-banenafspraak
+2025-08-04 15:22:45,817 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/prognose-trends/gevolgen-energieprijzen-sectoren
+2025-08-04 15:22:46,267 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/rijk-van-nijmegen/regio-in-beeld-2023
+2025-08-04 15:22:46,752 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/solliciteren/tips/sollicitatiegesprek/u-bent-afgewezen/index.aspx
+2025-08-04 15:22:47,189 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/gorinchem/onbenut-talent-in-gorinchem-2023
+2025-08-04 15:22:47,659 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/noord-limburg/werkgelegenheid-noord-limburg-licht-geraakt-door-corona
+2025-08-04 15:22:48,070 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/sectoren-en-beroepsgroepen-trends-2019-2023
+2025-08-04 15:22:48,547 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/haaglanden/regio-in-beeld-2024
+2025-08-04 15:22:48,987 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/zwolle/artikelen
+2025-08-04 15:22:49,533 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/friesland/masterclass-iedereen-doet-mee
+2025-08-04 15:22:49,972 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/hoe-gaat-u-om-met-een-gat-in-uw-cv.aspx
+2025-08-04 15:22:50,392 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/sociaal-jeugd-kinderopvang/4-oplossingen-personeelstekort-kinderopvang
+2025-08-04 15:22:50,841 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/tips/nieuwe-mogelijkheden/index.aspx
+2025-08-04 15:22:51,259 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/prognose-trends/spanningsindicator-arbeidsmarkt-voor-het-eerst-zeer-krap
+2025-08-04 15:22:51,753 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/midden-holland/jaaroverzicht-midden-holland-2022
+2025-08-04 15:22:52,234 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/prognose-trends/minder-banengroei-in-2023-en-2024
+2025-08-04 15:22:52,691 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/twente/regio-in-beeld-2022
+2025-08-04 15:22:53,121 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/over-werk-nl/dienstverlening/ww/56-plus/index.aspx
+2025-08-04 15:22:53,540 - INFO - 📄 Scraping: https://www.werk.nl/wsp/zuid-limburg/index.aspx
+2025-08-04 15:22:53,971 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/prognose-trends/veel-minder-krappe-beroepen-in-tweede-kwartaal
+2025-08-04 15:22:54,437 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/midden-holland/doorstroom-ww-naar-bijstand
+2025-08-04 15:22:54,860 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/midden-holland/regio-in-beeld-2022
+2025-08-04 15:22:55,296 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/gooi-vechtstreek/regio-in-beeld-2022
+2025-08-04 15:22:55,735 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/midden-gelderland/regio-in-beeld-2021
+2025-08-04 15:22:56,208 - INFO - 📄 Scraping: https://www.werk.nl/werkgevers/contract-ontslag/contract-loon/contract/index.aspx
+2025-08-04 15:22:56,667 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/solliciteren/tips/sollicitatiebrief/brief/index.aspx
+2025-08-04 15:22:57,101 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/50-plus-en-op-zoek-naar-werk.aspx
+2025-08-04 15:22:57,549 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/solliciteren/contract-en-loon/pensioen/index.aspx
+2025-08-04 15:22:57,973 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/drenthe/onbenut-talent-drenthe-2023
+2025-08-04 15:22:58,425 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/klantcontact/minder-medewerkers-klantcontact-gevraagd-krapte-blijft
+2025-08-04 15:22:58,874 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/prognose-trends/ongekend-hoge-arbeidsmarktspanning
+2025-08-04 15:22:59,345 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/kansen-arbeidsmarkt/overstapberoepen-werk-vinden-in-ander-beroep
+2025-08-04 15:22:59,792 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/midden-utrecht/artikelen
+2025-08-04 15:23:00,340 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/midden-limburg/werkgelegenheid-midden-limburg-geraakt-door-corona
+2025-08-04 15:23:00,804 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/over-werk-nl/dienstverlening/ww/jongeren/index.aspx
+2025-08-04 15:23:01,249 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/prognose-trends/kleine-daling-aantal-vacatures-verwacht
+2025-08-04 15:23:01,690 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/klantcontact/meer-belangstelling-ww-klantcontact
+2025-08-04 15:23:02,147 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/foodvalley/spanning-arbeidsmarkt-neemt-weer-toe
+2025-08-04 15:23:02,592 - INFO - 📄 Scraping: https://www.werk.nl/werkgevers/wervingsadvies/werkgeversservicepunt/contact/index.aspx
+2025-08-04 15:23:03,000 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/west-brabant/regio-in-beeld-2024
+2025-08-04 15:23:03,191 - INFO - 💾 Saved 199 pages to pure_content/complete_content_20250804_152303.json
+2025-08-04 15:23:03,191 - INFO - 📊 Progress: 200/1168 | Success: 199 | Failed: 1
+2025-08-04 15:23:03,496 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/stedendriehoek-noordwest-veluwe/regio-in-beeld-2023
+2025-08-04 15:23:03,987 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/klimaatbanen-een-goede-kans-op-werk.aspx
+2025-08-04 15:23:04,408 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/kansen-arbeidsmarkt/arbeidsmarktpositie-mbo-vergeleken
+2025-08-04 15:23:04,857 - INFO - 📄 Scraping: https://www.werk.nl/wsp/zuid-limburg/arbeidsmarkt/contactcenters/index.aspx
+2025-08-04 15:23:05,241 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/banenafspraak/toename-351-werkzame-personen-op-beschutte-werkplek-in-vierde-kwartaal-2021
+2025-08-04 15:23:05,692 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/foodvalley/regio-in-beeld-2022
+2025-08-04 15:23:06,146 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/zuid-kennemerland-ijmond/doorstroom-ww-naar-bijstand
+2025-08-04 15:23:06,588 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/werken-in-het-buitenland-met-hulp-van-eures.aspx
+2025-08-04 15:23:07,016 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/zeeland/regio-in-beeld-2024
+2025-08-04 15:23:07,473 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/archive
+2025-08-04 15:23:07,584 - WARNING - Regular scraping failed for https://www.werk.nl/arbeidsmarktinformatie/archive: 404 Client Error: Not Found for url: https://www.werk.nl/arbeidsmarktinformatie/archive
+2025-08-04 15:23:07,584 - INFO - 🔄 Fallback to JS for: https://www.werk.nl/arbeidsmarktinformatie/archive
+2025-08-04 15:23:12,854 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/prognose-trends/achter-de-cijfers-5-voordelen-van-krapte-op-de-arbeidsmarkt
+2025-08-04 15:23:13,290 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/economisch-administratief
+2025-08-04 15:23:13,726 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/solliciteren/tips/sollicitatiebrief/versturen/veilig/phishing/index.aspx
+2025-08-04 15:23:14,125 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/over-werk-nl/evenementen/ik-word-vrachtwagenchauffeur-instapdagen.aspx
+2025-08-04 15:23:14,538 - INFO - 📄 Scraping: https://www.werk.nl/werkgevers/wervingsadvies/personeel-zoeken-europa/recruiting-netherlands/index.aspx
+2025-08-04 15:23:14,950 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/rijk-van-nijmegen/doorstroom-ww-naar-bijstand
+2025-08-04 15:23:15,378 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/specifieke-groepen/ww/uitzendbranche-biedt-mogelijkheden-voor-WWers
+2025-08-04 15:23:15,751 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/banenafspraak/toename-van-291-werkzame-personen-op-een-beschutte-werkplek
+2025-08-04 15:23:16,169 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/cookies-verwijderen-computer
+2025-08-04 15:23:16,642 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/flevoland/regio-in-beeld-2024
+2025-08-04 15:23:17,099 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/visie/werkgevers-moeten-aan-de-bak
+2025-08-04 15:23:17,521 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/deel-uw-kennis-stap-over-naar-het-onderwijs.aspx
+2025-08-04 15:23:17,935 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/prognose-trends/achter-de-cijfers-veel-vacatures-betekent-nog-geen-krapte
+2025-08-04 15:23:18,380 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/artikelen
+2025-08-04 15:23:19,210 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/specifieke-groepen/ww/steeds-minder-mensen-werken-als-uitzendkracht
+2025-08-04 15:23:19,638 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/een-nieuwe-baan-hoe-maakt-u-een-goede-indruk.aspx
+2025-08-04 15:23:20,035 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/werving-behoud/werkgevers-houden-last-van-krappe-arbeidsmarkt
+2025-08-04 15:23:20,483 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/beroep-in-de-spotlights-cnc-frezer.aspx
+2025-08-04 15:23:20,888 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/bouw/technici-nodig-klimaatdoelen-gebouwde-omgeving
+2025-08-04 15:23:21,336 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/solliciteren/contract-en-loon/index.aspx
+2025-08-04 15:23:21,757 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/skills/STAP-budget-grote-verschillen-tussen-omscholen-en-bijscholen
+2025-08-04 15:23:22,209 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/west-brabant/personeelstekort-blijft-probleem-voor-brabantse-industrie
+2025-08-04 15:23:22,640 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/groot-amsterdam/artikelen
+2025-08-04 15:23:23,157 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/vacatures/index.aspx
+2025-08-04 15:23:23,540 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/ict
+2025-08-04 15:23:23,980 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/dashboards/ontwikkeling-werknemersbanen
+2025-08-04 15:23:25,022 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/zwolle/onbenut-talent-regio-zwolle
+2025-08-04 15:23:25,461 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/skills/artikelen
+2025-08-04 15:23:26,033 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/solliciteren/baankansen/test-uzelf/index.aspx
+2025-08-04 15:23:26,421 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/een-baan-zonder-te-solliciteren.aspx
+2025-08-04 15:23:26,837 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/voorbereiden-op-vragen-solliciatiegesprek.aspx
+2025-08-04 15:23:27,255 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/skills/competentnl-standaard-voor-skills-in-nederland
+2025-08-04 15:23:27,707 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/solliciteren-met-zichtbare-tatoeages-en-piercings.aspx
+2025-08-04 15:23:28,102 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/werkhoek/tips-voor-langdurig-werklozen.aspx
+2025-08-04 15:23:28,534 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/drechtsteden/regio-in-beeld-2021
+2025-08-04 15:23:29,003 - INFO - 📄 Scraping: https://www.werk.nl/wsp/zuid-limburg/over-ons/wsp-zuid-limburg/index.aspx
+2025-08-04 15:23:29,409 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/onderwijs/artikelen
+2025-08-04 15:23:29,844 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/holland-rijnland/onbenut-arbeidspotentieel-holland-rijnland
+2025-08-04 15:23:30,276 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/midden-gelderland/onbenut-talent-midden-gelderland-2023
+2025-08-04 15:23:30,728 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/drenthe/spanning-arbeidsmarkt-neemt-weer-toe
+2025-08-04 15:23:30,912 - INFO - 💾 Saved 249 pages to pure_content/complete_content_20250804_152330.json
+2025-08-04 15:23:30,912 - INFO - 📊 Progress: 250/1168 | Success: 249 | Failed: 1
+2025-08-04 15:23:31,217 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/over-werk-nl/handleiding/index.aspx
+2025-08-04 15:23:31,638 - INFO - 📄 Scraping: https://www.werk.nl/werkgevers/wervingsadvies/personeel-zoeken-europa/werven-nederland/index.aspx
+2025-08-04 15:23:32,013 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/ict/personeelstekort-in-ict-blijft-ondanks-toename-aantal-ict-ers
+2025-08-04 15:23:32,466 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/werving-behoud/het-belang-van-functie-eisen-volgens-werkgevers
+2025-08-04 15:23:32,919 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/werving-behoud/34-oplossingen-voor-personeelstekorten
+2025-08-04 15:23:33,411 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/zuid-limburg/spanning-arbeidsmarkt-neemt-weer-toe
+2025-08-04 15:23:33,848 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/banenafspraak/80674-extra-banen-gecreeerd-binnen-de-banenafspraak
+2025-08-04 15:23:34,274 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/solliciteren/contract-en-loon/loon/index.aspx
+2025-08-04 15:23:34,672 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/zuidoost-brabant/werkgelegenheid-zuidoost-brabant-geraakt-door-corona
+2025-08-04 15:23:35,107 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/drechtsteden/artikelen
+2025-08-04 15:23:35,601 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/rijnmond/regio-in-beeld-2023
+2025-08-04 15:23:36,041 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/zeeland/onbenut-talent-zeeland
+2025-08-04 15:23:36,473 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/banenafspraak/toename-503-werkzame-personen-indicatie-beschut-werk
+2025-08-04 15:23:36,911 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/prognose-trends/coronacrisis-veroorzaakt-snelle-omslag-op-de-arbeidsmarkt
+2025-08-04 15:23:37,290 - INFO - 📄 Scraping: https://www.werk.nl/beroepskeuze
+2025-08-04 15:23:37,348 - WARNING - discarding data: None
+2025-08-04 15:23:37,351 - INFO - 🔄 Fallback to JS for: https://www.werk.nl/beroepskeuze
+2025-08-04 15:23:42,209 - INFO - 📄 Scraping: https://www.werk.nl/werkgevers/wervingsadvies/personeel-subsidies/kandidatenverkenner-banenafspraak/haje/index.aspx
+2025-08-04 15:23:42,639 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/solliciteren/werk-zoeken/netwerk/index.aspx
+2025-08-04 15:23:43,088 - INFO - 📄 Scraping: https://www.werk.nl/werkzoekenden/index.aspx
+2025-08-04 15:23:43,497 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/regio-in-beeld-2021
+2025-08-04 15:23:43,942 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/sector/ict/Artikelen
+2025-08-04 15:23:44,377 - INFO - 📄 Scraping: https://www.werk.nl/arbeidsmarktinformatie/regio/zwolle/spanning-arbeidsmarkt-neemt-weer-toe

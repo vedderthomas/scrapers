@@ -1,0 +1,122 @@
+{
+  "scraping": {
+    "max_pages": {
+      "uwv.nl": 2000,
+      "werk.nl": 1000
+    },
+    "delay_between_requests": 0.8,
+    "timeout": 15,
+    "max_retries": 3,
+    "chunk_size": 1000,
+    "min_content_length": 100
+  },
+  "content_extraction": {
+    "uwv.nl": {
+      "main_content_selectors": [
+        "main",
+        ".main-content",
+        "#main",
+        ".content",
+        "article",
+        ".page-content"
+      ],
+      "title_selectors": [
+        "h1",
+        ".page-title",
+        ".article-title",
+        "title"
+      ],
+      "remove_selectors": [
+        "nav",
+        ".navigation",
+        ".breadcrumb",
+        ".sidebar",
+        "footer",
+        ".footer",
+        ".cookie-banner",
+        ".advertisement",
+        ".social-share",
+        ".related-links",
+        ".print-button",
+        ".back-to-top",
+        ".skip-links",
+        ".header-search",
+        ".site-header",
+        ".page-footer"
+      ]
+    },
+    "werk.nl": {
+      "main_content_selectors": [
+        "main",
+        ".main-content",
+        "#content",
+        ".page-content",
+        "article",
+        ".content-wrapper"
+      ],
+      "title_selectors": [
+        "h1",
+        ".page-title",
+        ".content-title",
+        "title"
+      ],
+      "remove_selectors": [
+        "nav",
+        ".nav",
+        ".navigation",
+        ".breadcrumb",
+        ".sidebar",
+        "footer",
+        ".cookie-consent",
+        ".advertisement",
+        ".social-media",
+        ".related-content",
+        ".search-bar",
+        ".site-header",
+        ".page-footer"
+      ]
+    }
+  },
+  "categories": {
+    "path_keywords": {
+      "werkgevers": ["werkgever", "employer", "bedrijf", "organisatie"],
+      "particulieren": ["particulier", "individual", "persoon", "burger"],
+      "uitkeringen": ["uitkering", "benefit", "ww", "wao", "wia", "aow", "bijstand"],
+      "werk": ["werk", "job", "vacature", "vacancy", "baan", "carriere"],
+      "nieuws": ["nieuws", "news", "pers", "press", "artikel"],
+      "over_uwv": ["over", "about", "organisatie", "missie", "visie"],
+      "contact": ["contact", "bereikbaarheid", "kantoor", "adres"],
+      "wet_regelgeving": ["wet", "regel", "beleid", "procedure", "richtlijn"]
+    }
+  },
+  "vector_database": {
+    "chunk_overlap": 50,
+    "min_chunk_size": 100,
+    "max_chunk_size": 1200,
+    "metadata_fields": [
+      "url",
+      "title",
+      "heading",
+      "category",
+      "domain",
+      "language",
+      "published_date",
+      "chunk_type"
+    ]
+  },
+  "output": {
+    "directory": "rag_data",
+    "save_frequency": 50,
+    "formats": {
+      "full_data": true,
+      "vector_chunks": true,
+      "csv_export": false,
+      "xml_export": false
+    }
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "scraper.log",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  }
+}

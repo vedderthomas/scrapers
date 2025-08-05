@@ -1,0 +1,25 @@
+# Core scraping dependencies
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+lxml>=4.9.0
+
+# Advanced content extraction
+trafilatura>=1.6.0
+
+# JavaScript rendering (optional but recommended)
+playwright>=1.30.0
+
+# Standard libraries (usually included with Python)
+urllib3>=1.26.0
+pathlib
+hashlib
+json
+xml.etree.ElementTree
+datetime
+logging
+re
+time
+typing
+
+# For development/testing
+pytest>=7.0.0

@@ -1,0 +1,16 @@
+{
+  "timestamp": "20250804_140804",
+  "pages_scraped": 75,
+  "chunks_created": 161,
+  "categories": {
+    "uitkeringen": 160,
+    "werkgevers": 1
+  },
+  "domains": {
+    "www.uwv.nl": 161
+  },
+  "extractors": {
+    "playwright+trafilatura": 21,
+    "trafilatura": 54
+  }
+}
